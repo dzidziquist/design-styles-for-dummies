@@ -22,7 +22,7 @@ export default function Home() {
       {/* Header */}
       <header className="bg-black px-5 md:px-10 py-4 flex items-center justify-between gap-4">
         <span className="text-white font-black text-sm md:text-base tracking-widest uppercase whitespace-nowrap">
-          Design Styles for Dummies
+          Design Styles for Beginners
         </span>
         <span className="text-[#f5f100] font-bold text-[10px] uppercase tracking-widest opacity-70 whitespace-nowrap">
           12 Chapters · Free
@@ -92,7 +92,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="mt-4 px-6 md:px-10 py-8 border-t-4 border-black flex items-center justify-between">
         <span className="font-black text-xs uppercase tracking-widest text-black/40">
-          Design Styles for Dummies
+          Design Styles for Beginners
         </span>
         <span className="text-xs text-black/30 font-medium">
           Made with 💛 from DzidziQ
