@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Design Styles for Dummies",
+  title: "Design Styles for Beginners",
   description: "A comprehensive, visual, interactive guide to everything UX/UI design.",
 };
 
